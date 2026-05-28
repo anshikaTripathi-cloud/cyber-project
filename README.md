@@ -1,0 +1,2 @@
+# cyber project
+This project is an interactive, Machine Learning-powered web application designed to identify and classify cyber threats in text communications, specifically focusing on Phishing and Spam detection. Developed as part of the Capstone Project-I at IIT Patna, the application provides a user-friendly interface where users can paste emails or SMS messages and receive instant security risk assessments.
